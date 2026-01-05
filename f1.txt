@@ -1,2 +1,7 @@
 one
+
 file f1 before c1
+
+added from feature-1 branch
+
+after merging  feature-1 to master
