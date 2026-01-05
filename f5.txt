@@ -1,4 +1,11 @@
 five
 
 added from master again
+
 file f5 before c4
+
+modified from feature - 2
+
+
+
+merging feature 2 to master
