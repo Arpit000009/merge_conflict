@@ -1,2 +1,7 @@
 four
+
 file f4 before c4
+
+added from feature 1a
+
+merging feature 1a to master
