@@ -1,2 +1,8 @@
 one
+
 added from feature-1 branch
+
+
+added from feature2 branch
+
+after merging feature 2 to feature 1
